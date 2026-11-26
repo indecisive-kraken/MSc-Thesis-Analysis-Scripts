@@ -64,7 +64,7 @@ msc-analysis-full-scripts/
 - ### For individual scripts open a terminal/console and use the command outlined below:
 
 ```text
-    python3 -m filename.py
+    python3 -m packagename
 ```
 
 ## 🔑 LICENSE
